@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Rakshya Only</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== PAGE 1: Name Check ========== -->
+  <section id="page1" class="page active">
+    <div class="card">
+      <h1>Enter your first name cuty</h1>
+      <input type="text" id="nameInput" placeholder="Type your name here..." autocomplete="off" />
+      <button id="checkNameBtn">Submit</button>
+      <p id="errorMsg" class="error hidden">not for you lady or transformer</p>
+      <div id="gifPlaceholder" class="gif-box">
+        <img id="introGif" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDIwbWJpb3pnM3pqNmptcWpmczFnbnJnbTRodjN6dTlxcjB1MWF6NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rY1CLZeW1WwnL1qOua/giphy.webp" alt="cute gif" class="hidden" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE 2: Are you a bad girl? ========== -->
+  <section id="page2" class="page">
+    <div class="card">
+      <div class="gif-box">
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDIwbWJpb3pnM3pqNmptcWpmczFnbnJnbTRodjN6dTlxcjB1MWF6NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rY1CLZeW1WwnL1qOua/giphy.webp" alt="cute gif" />
+      </div>
+      <h2>Are you a bad girl?</h2>
+
+      <div class="btn-area" id="btnArea2">
+        <button class="yes-btn" id="yesBtn2">Yes</button>
+        <button class="no-btn" id="noBtn2">No</button>
+      </div>
+
+      <div id="page2Result" class="result hidden">
+        <p class="message">I knew you are</p>
+        <button class="next-btn" data-go="page3">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE 3: Will you open company? ========== -->
+  <section id="page3" class="page">
+    <div class="card">
+      <h2>Will you open company after becoming fullStack developer?</h2>
+
+      <div class="btn-area" id="btnArea3">
+        <button class="yes-btn" id="yesBtn3">Yes</button>
+        <button class="no-btn" id="noBtn3">No</button>
+      </div>
+
+      <div id="page3Result" class="result hidden">
+        <p class="message">Ok then</p>
+        <button class="next-btn" data-go="page4">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE 4: Will you hire me? ========== -->
+  <section id="page4" class="page">
+    <div class="card">
+      <h2>Will you hire me?</h2>
+
+      <div class="btn-area" id="btnArea4">
+        <button class="yes-btn" id="yesBtn4">Yes</button>
+        <button class="no-btn" id="noBtn4">No</button>
+      </div>
+
+      <div id="page4Result" class="result hidden">
+        <p class="message">I knew it you will</p>
+        <button class="next-btn" data-go="page5">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE 5: Want to see your future husband? ========== -->
+  <section id="page5" class="page">
+    <div class="card">
+      <h2>Want to see your future husband?</h2>
+
+      <div class="btn-area" id="btnArea5">
+        <button class="yes-btn" id="yesBtn5">Yes</button>
+        <button class="no-btn" id="noBtn5">No</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL REVEAL ========== -->
+  <section id="finalPage" class="page">
+    <div class="card final-card">
+      <h2>Your Future Husband</h2>
+      <div class="image-wrapper" id="imageWrapper">
+        <img id="husbandImg" 
+             src="/img.jpg" 
+             alt="Future Husband" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Audio -->
+  <audio id="sound1" preload="auto">
+    <source src="music1.mp3" type="audio/mpeg" />
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="sound2" preload="auto">
+    <source src="music2.mp3" type="audio/mpeg" />
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
